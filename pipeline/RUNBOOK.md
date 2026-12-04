@@ -20,6 +20,16 @@ Never post anything outside this plan. If something is unclear or broken, do the
 | Channels | Facebook page "Think Like a CEO" (`6b1204eb8541f09ecb39f4e4`); Instagram and YouTube once the owner connects them: always call `list_channels` and post only to channels that exist |
 | Time zone | Europe/London. Use `get_account` `currentTime` for the UTC offset (+00:00 in winter) |
 
+## AI-content label (owner's rule, every post)
+
+Every post made through Buffer must carry the AI-generated label wherever Buffer offers it:
+
+- Instagram: `instagram.isAiGenerated: true`
+- YouTube: `youtube.isAiGenerated: true`
+- TikTok, if connected later: `tiktok.isAiGenerated: true` (video posts)
+
+Buffer has no AI-label field for Facebook. For Facebook, end the caption with the line `AI-assisted content`.
+
 ## 0. Set up (both runs)
 
 1. `add_repo` owner `Saroj009`, repo `social-media-account-management`, access `push`.
@@ -65,9 +75,9 @@ Never post anything outside this plan. If something is unclear or broken, do the
 
    | Platform | Metadata | Text |
    |---|---|---|
-   | Facebook | `facebook: {type: reel}` | 2-line hook + the question + 4 hashtags |
-   | Instagram | `instagram: {type: reel, shouldShareToFeed: true, firstComment: <the question>}` | caption + 8–10 hashtags |
-   | YouTube | `youtube: {type: short, title: <≤60 chars>, categoryId: "27", madeForKids: false, privacy: public}` | description ends with `#shorts` |
+   | Facebook | `facebook: {type: reel}` | 2-line hook + the question + 4 hashtags + `AI-assisted content` |
+   | Instagram | `instagram: {type: reel, shouldShareToFeed: true, isAiGenerated: true, firstComment: <the question>}` | caption + 8–10 hashtags |
+   | YouTube | `youtube: {type: short, title: <≤60 chars>, categoryId: "27", madeForKids: false, privacy: public, isAiGenerated: true}` | description ends with `#shorts` |
 
 10. **Record.** Set the entry's `status` to `scheduled` and add the Buffer post ids. Commit and push `pipeline/calendar.json`.
 
@@ -83,9 +93,9 @@ Never post anything outside this plan. If something is unclear or broken, do the
    - Never copy a headline or sentence word for word. No photos, no logos.
 3. Run `python3 pipeline/news/render.py posters.json out/`, then **open every JPG and look at it**. Shorten any text that crowds or overflows.
 4. Push the posters to `media/<today>/news-<n>.jpg` and check each raw URL returns 200.
-5. **Buffer.** Facebook: `facebook: {type: post}`. Instagram: `instagram: {type: post, shouldShareToFeed: true}`.
+5. **Buffer.** Facebook: `facebook: {type: post}`. Instagram: `instagram: {type: post, shouldShareToFeed: true, isAiGenerated: true}`.
    Use the image asset with `altText` = the headline, at 08:00, 11:00, 13:00, 18:00, 21:00 today, skipping any time already past.
-   Caption: 2-sentence summary, a question, "Source: <name>", 5 hashtags (#businessnews #uknews #economy #money #thinklikeaceo; swap 2 to fit the story).
+   Caption: 2-sentence summary, a question, "Source: <name>", 5 hashtags (Facebook: plus the line `AI-assisted content`) (#businessnews #uknews #economy #money #thinklikeaceo; swap 2 to fit the story).
    YouTube gets no posters.
 6. Append the day's 5 headlines to `pipeline/news-log.md`, then commit and push.
 
