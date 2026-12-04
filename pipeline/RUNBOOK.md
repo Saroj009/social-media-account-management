@@ -20,6 +20,13 @@ Never post anything outside this plan. If something is unclear or broken, do the
 | Channels | Facebook `6b1204eb8541f09ecb39f4e4`, Instagram `6b12f6d48541f09ecb466d33`, YouTube `6b12f6f48541f09ecb466ebb`. **Never post to TikTok** (the owner uploads TikTok by hand). Call `list_channels` to confirm. |
 | Time zone | Europe/London. Use `get_account` `currentTime` for the UTC offset (+00:00 in winter) |
 
+## Currency (owner's rule, every video and poster)
+
+All money is in **US dollars ($)**, the international standard. Never use £ or mix currencies inside one video.
+Use US or international figures that are correct in dollars; don't just swap the symbol on UK numbers.
+For UK-only ideas (VAT, HMRC rules), use the general term (sales tax, government) or the US equivalent.
+News posters about UK stories may quote the original £ figure, followed by the $ equivalent in brackets.
+
 ## AI-content label (owner's rule, every post)
 
 Every post made through Buffer must carry the AI-generated label wherever Buffer offers it:
@@ -48,7 +55,7 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
    - Use the entry's angle and format. Lines are cuts (1.5–3.5 s each).
    - **The last line is the entry's `cta`:** `Q:` means end with that question, plus "Comment below!"; `save` means "Save this for later."; `follow` means "Follow for part 2."
    - Check every fact with WebSearch against reliable sources (official stats, company filings, BBC/Reuters/FT) and list them in `script.json` `sources`.
-     Current-figure topics (rates, tax rules) use this week's numbers. No invented quotes. Real people are named in narration only, never drawn. No brand logos.
+     Current-figure topics (rates, tax rules) use this week's numbers, in US dollars. No invented quotes. Real people are named in narration only, never drawn. No brand logos.
    - Write numbers as spoken. Put the digit forms in `caps`.
 4. **Voice.** Make one `creative_generate_speech` call **per sentence**, with no retries.
    Then `creative_get_generations` gives `full_res_url`; download each with `curl -sSL -o sNN.mp3 "<url>"`.
