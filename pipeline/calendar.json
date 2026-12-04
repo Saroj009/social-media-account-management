@@ -18,10 +18,15 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Guess how much of that $5 is profit. Comment your guess!",
-   "status": "todo",
+   "status": "scheduled",
    "media": "media/2026-12-05/ep01-where-does-your-5-coffee-go.mp4",
    "dueAt": "2026-12-05T03:00:00+00:00",
-   "redo_note": "Remade in US dollars on owner request; old Buffer posts deleted"
+   "redo_note": "Kept the original £ version at the owner's request (re-scheduled 4 Dec)",
+   "buffer": {
+    "facebook": "6b132e8be6d8f4e4b9af0764",
+    "instagram": "6b132e8ceeb274c85c0e3ca1",
+    "youtube": "6b132e8d1925655da3c80a3d"
+   }
   },
   {
    "ep": 2,
@@ -35,10 +40,15 @@
    "style": "tall-tale",
    "format": "experiment",
    "cta": "Q:Have you ever bought something because it was .99? Comment below.",
-   "status": "todo",
+   "status": "scheduled",
    "media": "media/2026-12-05/ep02-why-9-99-feels-cheaper-than-10.mp4",
    "dueAt": "2026-12-05T15:00:00+00:00",
-   "redo_note": "Remade in US dollars on owner request; old Buffer posts deleted"
+   "redo_note": "Kept the original £ version at the owner's request (re-scheduled 4 Dec)",
+   "buffer": {
+    "facebook": "6b132e8ed295acd338405c5f",
+    "instagram": "6b132e8ed295acd338405cbc",
+    "youtube": "6b132e8f1925655da3c80f0d"
+   }
   },
   {
    "ep": 3,
