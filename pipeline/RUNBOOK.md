@@ -25,7 +25,7 @@ Never post anything outside this plan. If something is unclear or broken, do the
 All money is in **US dollars ($)**, the international standard. Never use £ or mix currencies inside one video.
 Use US or international figures that are correct in dollars; don't just swap the symbol on UK numbers.
 For UK-only ideas (VAT, HMRC rules), use the general term (sales tax, government) or the US equivalent.
-News posters about UK stories may quote the original £ figure, followed by the $ equivalent in brackets.
+**News posters (owner's rule):** UK amounts are written in **£** (e.g. a UK bank, UK prices, UK government figures). Every other amount is written in **$**. Don't convert between them.
 
 ## AI-content label (owner's rule, every post)
 
