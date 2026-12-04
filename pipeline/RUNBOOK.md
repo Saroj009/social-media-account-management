@@ -17,7 +17,7 @@ Never post anything outside this plan. If something is unclear or broken, do the
 | Public media URL | `https://raw.githubusercontent.com/Saroj009/social-media-account-management/videos/media/<YYYY-MM-DD>/<file>` |
 | Voice | ElevenLabs **BRITISH MAN SAROJ**, voice_id `j7EEVXzzmbKgeowZgs1t`, model `eleven_v4`, `generations_count: 1`. **No other voice, ever.** |
 | Buffer organization | `6b12014eb881013c4406ac5a` ("My organization"), free plan: 3 channels, 10 queued posts per channel |
-| Channels | Facebook page "Think Like a CEO" (`6b1204eb8541f09ecb39f4e4`); Instagram and YouTube once the owner connects them: always call `list_channels` and post only to channels that exist |
+| Channels | Facebook `6b1204eb8541f09ecb39f4e4`, Instagram `6b12f6d48541f09ecb466d33`, YouTube `6b12f6f48541f09ecb466ebb`. **Never post to TikTok** (the owner uploads TikTok by hand). Call `list_channels` to confirm. |
 | Time zone | Europe/London. Use `get_account` `currentTime` for the UTC offset (+00:00 in winter) |
 
 ## AI-content label (owner's rule, every post)
