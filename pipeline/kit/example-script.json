@@ -1,0 +1,24 @@
+{
+  "title": "Why Umbrellas Cost More When It Rains",
+  "voice": "BRITISH MAN SAROJ (ElevenLabs j7EEVXzzmbKgeowZgs1t, eleven_v4)",
+  "lead": 0.3,
+  "outro": 0.8,
+  "music": "bounce",
+  "sources": ["Standard textbook supply-and-demand model (no statistics or named companies used)"],
+  "lines": [
+    { "text": "Why does the same umbrella cost five dollars when it's sunny,", "caps": "Why | does the | same | umbrella | cost | $5 | when | it's | sunny," },
+    { "text": "and fifteen when it rains?", "caps": "and | $15 | when | it rains?" },
+    { "text": "That's supply and demand." },
+    { "text": "Demand is how many people want something," },
+    { "text": "and supply is how much of it is around." },
+    { "text": "When it pours, everyone wants an umbrella at once," },
+    { "text": "but the seller only has ten," },
+    { "text": "so he raises the price until only ten people still want one." },
+    { "text": "Then a second seller rolls up with a full cart." },
+    { "text": "More supply, more choice," },
+    { "text": "and prices slide back down." },
+    { "text": "And when the sun comes out, demand vanishes, and so does the price." },
+    { "text": "So when a price jumps, don't ask what it costs to make." },
+    { "text": "Ask how many people want it right now." }
+  ]
+}

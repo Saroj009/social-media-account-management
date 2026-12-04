@@ -1,0 +1,94 @@
+# Think Like a CEO: daily content runbook
+
+Two scheduled runs use this file. Each starts in a fresh session with nothing on disk.
+
+- **VIDEO RUN** (daily about 19:47 UK) makes **tomorrow's** videos from `calendar.json` and schedules them for 03:00 and 15:00 UK.
+- **NEWS RUN** (daily about 06:13 UK) makes **today's** 5 news posters and schedules them for 08:00, 11:00, 13:00, 18:00 and 21:00 UK.
+
+The owner asked for this daily automation and for the posts to be scheduled without checking with them each day.
+Never post anything outside this plan. If something is unclear or broken, do the safe part, skip the rest and say so in the final message.
+
+## Fixed facts
+
+| What | Value |
+|---|---|
+| Brand | Think Like a CEO |
+| GitHub repo / branch | `Saroj009/social-media-account-management`, branch `videos` (never `main`) |
+| Public media URL | `https://raw.githubusercontent.com/Saroj009/social-media-account-management/videos/media/<YYYY-MM-DD>/<file>` |
+| Voice | ElevenLabs **BRITISH MAN SAROJ**, voice_id `j7EEVXzzmbKgeowZgs1t`, model `eleven_v4`, `generations_count: 1`. **No other voice, ever.** |
+| Buffer organization | `6b12014eb881013c4406ac5a` ("My organization"), free plan: 3 channels, 10 queued posts per channel |
+| Channels | Facebook page "Think Like a CEO" (`6b1204eb8541f09ecb39f4e4`); Instagram and YouTube once the owner connects them: always call `list_channels` and post only to channels that exist |
+| Time zone | Europe/London. Use `get_account` `currentTime` for the UTC offset (+00:00 in winter) |
+
+## 0. Set up (both runs)
+
+1. `add_repo` owner `Saroj009`, repo `social-media-account-management`, access `push`.
+   Then `git clone --depth 1 -b videos https://github.com/Saroj009/social-media-account-management /home/claude/repo` (10 min timeout).
+2. Check `which ffmpeg node google-chrome` (or chromium). VIDEO RUN only: make sure `~/.faceless-shorts/venv/bin/python -c "import numpy, scipy"` works.
+   If not, run the faceless-shorts skill's `scripts/setup.sh`. Its Kokoro and Whisper downloads are not needed and may fail; that's fine.
+3. Commit as `-c user.name="Saroj009" -c user.email="sjha5791@gmail.com"` and push with `git -c push.negotiate=true push origin videos`.
+
+## VIDEO RUN
+
+1. **Pick the videos.** In `pipeline/calendar.json`, take entries whose `date` is tomorrow (UK) and `status` is `todo`; there are 1 or 2. If none, stop.
+2. **Check credits.** Call ElevenLabs `account_get_usage`. You need about 800 characters per video (`character_limit - character_count`).
+   If there isn't enough, make only what fits and tell the owner in the final message.
+3. **Write the script** (per video). Load the faceless-shorts skill and read the style's `STYLE.md`.
+   - About **110–125 words** (≤ 750 characters), about 50 s. Conversational, with a hook question or surprising fact in the first line.
+   - Use the entry's angle and format. Lines are cuts (1.5–3.5 s each).
+   - **The last line is the entry's `cta`:** `Q:` means end with that question, plus "Comment below!"; `save` means "Save this for later."; `follow` means "Follow for part 2."
+   - Check every fact with WebSearch against reliable sources (official stats, company filings, BBC/Reuters/FT) and list them in `script.json` `sources`.
+     Current-figure topics (rates, tax rules) use this week's numbers. No invented quotes. Real people are named in narration only, never drawn. No brand logos.
+   - Write numbers as spoken. Put the digit forms in `caps`.
+4. **Voice.** Make one `creative_generate_speech` call **per sentence**, with no retries.
+   Then `creative_get_generations` gives `full_res_url`; download each with `curl -sSL -o sNN.mp3 "<url>"`.
+   If the download is refused (403 or proxy), **stop the video part**: the owner must allow `elevenlabsusercontent.com` in Claude's network settings. Say so in the final message.
+   Then run `~/.faceless-shorts/venv/bin/python pipeline/assemble_voice.py <project> s01.mp3 s02.mp3 …`. This writes `data/narration.wav`, `lines.json` and `words.json` with exact timing.
+5. **Build.**
+   - **Tall Tale:** copy `pipeline/kit` to `~/faceless-shorts/epNN/`. It already has the cart, `badges.js` (`badge`, `stampMark`, `gauge`, `rain`), lemonade/umbrella carts and weather. Use `example-shots-*.js` as patterns.
+   - **Deep Dive / Night File:** use the skill's `new_video.sh <style> epNN`.
+   - Use new sets, props, camera moves and characters each time, so no two videos look alike.
+   Then run `node tools/capture.mjs check`, then `cues`, then `~/.faceless-shorts/venv/bin/python tools/mix.py .`.
+6. **QA.** Render `SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024' node tools/capture.mjs sheet review/all.jpg 1 8` and look at every frame. Check:
+   - nothing covers a face
+   - no foreground poles or people right against the camera
+   - captions don't hit overlays
+   - no mirrored text
+   - the camera actually frames the action
+   Fix and re-check.
+7. **Render** in two halves, each in the foreground with a 600000 ms timeout: `FPS=24 … node tools/capture.mjs video renders/p1.mp4 0 <mid>`, then `<mid> <end>`.
+   Join them with `ffmpeg -f concat … -i data/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -shortest`.
+   Make the upload copy with `-c:v libx264 -crf 25 -preset veryfast -c:a aac -b:a 128k -movflags +faststart` (aim for under 20 MB). Save a cover frame as JPG.
+8. **Publish the files.** Copy to `media/<date>/epNN-<slug>.mp4` and `.jpg` in the repo, commit and push.
+   Check the link with `curl -sI <raw url>`, which must return 200.
+9. **Schedule in Buffer.** Use `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <date>T03:00:00+00:00` (or 15:00). Pass the video as `assets: [{video: {url, metadata: {title}}}]`.
+
+   | Platform | Metadata | Text |
+   |---|---|---|
+   | Facebook | `facebook: {type: reel}` | 2-line hook + the question + 4 hashtags |
+   | Instagram | `instagram: {type: reel, shouldShareToFeed: true, firstComment: <the question>}` | caption + 8–10 hashtags |
+   | YouTube | `youtube: {type: short, title: <≤60 chars>, categoryId: "27", madeForKids: false, privacy: public}` | description ends with `#shorts` |
+
+10. **Record.** Set the entry's `status` to `scheduled` and add the Buffer post ids. Commit and push `pipeline/calendar.json`.
+
+## NEWS RUN
+
+1. **Find 5 stories from the last 24 h:** 3 UK, 2 world. Use WebSearch, and WebFetch the articles you use.
+   Sources: BBC Business, Reuters, FT, Guardian, Sky News, City AM, Bank of England, ONS, plus major world outlets.
+   Each story needs 2 sources, or 1 official one. Pick stories normal people feel (prices, jobs, rates, big brands). Avoid repeating yesterday's stories (see `pipeline/news-log.md`).
+2. **Write `posters.json`** (format in `pipeline/news/render.py`), **all in your own words**.
+   - headline ≤ 70 chars; summary ≤ 2 sentences; one "why it matters" line; source name and date
+   - optional `stat` plus `statLabel` for one checked number
+   - theme `uk` / `world` / `markets` / `tech`
+   - Never copy a headline or sentence word for word. No photos, no logos.
+3. Run `python3 pipeline/news/render.py posters.json out/`, then **open every JPG and look at it**. Shorten any text that crowds or overflows.
+4. Push the posters to `media/<today>/news-<n>.jpg` and check each raw URL returns 200.
+5. **Buffer.** Facebook: `facebook: {type: post}`. Instagram: `instagram: {type: post, shouldShareToFeed: true}`.
+   Use the image asset with `altText` = the headline, at 08:00, 11:00, 13:00, 18:00, 21:00 today, skipping any time already past.
+   Caption: 2-sentence summary, a question, "Source: <name>", 5 hashtags (#businessnews #uknews #economy #money #thinklikeaceo; swap 2 to fit the story).
+   YouTube gets no posters.
+6. Append the day's 5 headlines to `pipeline/news-log.md`, then commit and push.
+
+## Final message (both runs)
+
+Send one short summary: what was made, when each post goes out, and anything skipped and why (credits, blocked download, channel not connected, queue full).
