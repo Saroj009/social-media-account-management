@@ -76,7 +76,7 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
    | Platform | Metadata | Text |
    |---|---|---|
    | Facebook | `facebook: {type: reel}` | 2-line hook + the question + 4 hashtags + `AI-assisted content` |
-   | Instagram | `instagram: {type: reel, shouldShareToFeed: true, isAiGenerated: true, firstComment: <the question>}` | caption + 8–10 hashtags |
+   | Instagram | `instagram: {type: reel, shouldShareToFeed: true, isAiGenerated: true}` (no firstComment: Buffer's free plan refuses it) | caption + 8–10 hashtags |
    | YouTube | `youtube: {type: short, title: <≤60 chars>, categoryId: "27", madeForKids: false, privacy: public, isAiGenerated: true}` | description ends with `#shorts` |
 
 10. **Record.** Set the entry's `status` to `scheduled` and add the Buffer post ids. Commit and push `pipeline/calendar.json`.
