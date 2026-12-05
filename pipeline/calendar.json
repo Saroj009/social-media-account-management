@@ -76,7 +76,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Which price rise shocked you most this year? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 5,
@@ -104,7 +105,8 @@
    "style": "deep-dive",
    "format": "camera journey",
    "cta": "save",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 7,
@@ -146,7 +148,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:What do you always end up buying extra? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 10,
@@ -202,7 +205,8 @@
    "style": "tall-tale",
    "format": "experiment",
    "cta": "Q:Small, medium or large: which do you buy? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 14,
@@ -244,7 +248,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "save",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 17,
@@ -286,7 +291,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "save",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 20,
@@ -328,7 +334,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:What would you pitch? Tell us in the comments.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 23,
@@ -370,7 +377,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:$99.99 or $100: which feels more premium? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 26,
@@ -440,7 +448,8 @@
    "style": "tall-tale",
    "format": "experiment",
    "cta": "Q:Which advert jingle is stuck in your head? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 31,
@@ -482,7 +491,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "follow",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 34,
@@ -566,7 +576,8 @@
    "style": "tall-tale",
    "format": "experiment",
    "cta": "Q:Will you check the bottom shelf next time? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 40,
@@ -594,7 +605,8 @@
    "style": "night-file",
    "format": "secret reveal",
    "cta": "Q:Have you fallen for 'only 2 left'? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 42,
@@ -636,7 +648,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Has a late payment ever hurt you? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 45,
@@ -692,7 +705,8 @@
    "style": "tall-tale",
    "format": "quiz",
    "cta": "Q:Is a car an asset or a liability? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 49,

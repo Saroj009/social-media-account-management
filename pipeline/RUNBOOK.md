@@ -58,6 +58,15 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
    - Check every fact with WebSearch against reliable sources (official stats, company filings, BBC/Reuters/FT) and list them in `script.json` `sources`.
      Current-figure topics (rates, tax rules) use this week's numbers, in US dollars. No invented quotes. Real people are named in narration only, never drawn. No brand logos.
    - Write numbers as spoken. Put the digit forms in `caps`.
+   - **Make it gripping (owner's rule, every video):**
+     - Hook in the first 2 seconds: a surprising number, a bold claim or a "you've been fooled" moment. Never open with "Today we'll talk about…".
+     - Research past the obvious: find at least one surprising, little-known fact or number (filings, official stats, reputable press) and build the video around it.
+     - Open a loop early ("the last reason is the sneakiest") and pay it off before the CTA.
+     - Make it personal: tie it to the viewer's own wallet or day ("next time you buy a coffee…").
+     - Short, punchy, spoken sentences; specific numbers beat vague words; something new on screen every 2–3 s.
+   - **Double-meaning joke (owner's rule, only some videos):** if the entry has `"joke": true`, add ONE cheeky double-meaning business pun or one-liner and give it a beat (a pause or reaction shot).
+     Example for banks: "Your money gets around more than you do." Keep it cheeky but PG, safe for every platform: a wink is fine, nothing explicit or crude, never mocking real people or groups. The fact around it must still be true.
+     Entries without the flag get no forced joke (light humour is fine). About 1 in 3 entries carry the flag; keep it that way when adding new ones.
 4. **Voice.** Make one `creative_generate_speech` call **per sentence**, with no retries.
    Then `creative_get_generations` gives `full_res_url`; download each with `curl -sSL -o sNN.mp3 "<url>"`.
    If the download is refused (403 or proxy), **stop the video part**: the owner must allow `elevenlabsusercontent.com` in Claude's network settings. Say so in the final message.
