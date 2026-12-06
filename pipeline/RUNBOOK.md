@@ -2,7 +2,7 @@
 
 Two scheduled runs use this file. Each starts in a fresh session with nothing on disk.
 
-- **VIDEO RUN** (twice daily, about 01:15 and 13:15 UK) makes **one** video per run, 1–2 hours before it posts: the 01:15 run makes today's 03:00 video, the 13:15 run makes today's 15:00 video. **Never make a video the evening before (owner's rule).**
+- **VIDEO RUN** (twice daily, about 10:15 and 17:15 UK) makes **one** video per run, 1–2 hours before it posts: the 10:15 run makes today's 12:30 video, the 17:15 run makes today's 19:00 video. **Never make a video the evening before (owner's rule).** (Until 6 Dec 2026 the slots were 03:00 and 15:00, made at 01:15 and 13:15.)
 - **NEWS RUN** (daily about 06:13 UK) makes **today's** 5 news posters and schedules them for 08:00, 11:00, 13:00, 18:00 and 21:00 UK.
 
 The owner asked for this daily automation and for the posts to be scheduled without checking with them each day.
@@ -47,7 +47,7 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
 
 ## VIDEO RUN
 
-1. **Pick ONE video.** In `pipeline/calendar.json`, take the single entry whose `date` is today (UK), whose `time` is this run's slot (run starting before 12:00 UK → `03:00`; from 12:00 → `15:00`) and whose `status` is `todo`.
+1. **Pick ONE video.** In `pipeline/calendar.json`, take the single entry whose `date` is today (UK), whose `status` is `todo` and whose `time` is the next slot at or after now (UK), at most 4 hours away. Video slots are 12:30 and 19:00 from 7 Dec 2026 (one video a day at 19:00 from 25 Dec).
    If there is none, stop. Never make a video for another slot or another day, and never make two in one run.
 2. **Check credits.** Call ElevenLabs `account_get_usage`. You need about 800 characters per video (`character_limit - character_count`).
    If there isn't enough, make only what fits and tell the owner in the final message.
@@ -88,7 +88,7 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
    Make the upload copy with `-c:v libx264 -crf 25 -preset veryfast -c:a aac -b:a 128k -movflags +faststart` (aim for under 20 MB). Save a cover frame as JPG.
 8. **Publish the files.** Copy to `media/<date>/epNN-<slug>.mp4` and `.jpg` in the repo, commit and push.
    Check the link with `curl -sI <raw url>`, which must return 200.
-9. **Schedule in Buffer.** Use `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <today>T03:00:00+00:00` (or 15:00, the entry's `time`). Pass the video as `assets: [{video: {url, metadata: {title}}}]`.
+9. **Schedule in Buffer.** Use `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <today>T<the entry's time>:00+00:00` (12:30 or 19:00). Pass the video as `assets: [{video: {url, metadata: {title}}}]`.
    If that time has passed, or is less than 5 minutes away, when the video is ready, use 10 minutes from now instead and say so in the final message.
 
    | Platform | Metadata | Text |
