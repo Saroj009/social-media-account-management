@@ -3,7 +3,7 @@
 Two scheduled runs use this file. Each starts in a fresh session with nothing on disk.
 
 - **VIDEO RUN** (twice daily, about 10:15 and 17:15 UK) makes **one** video per run, 1–2 hours before it posts: the 10:15 run makes today's 12:30 video, the 17:15 run makes today's 19:00 video. **Never make a video the evening before (owner's rule).** (Until 6 Dec 2026 the slots were 03:00 and 15:00, made at 01:15 and 13:15.)
-- **NEWS RUN** (daily about 06:13 UK) makes **today's** 5 news posters and schedules them for 08:00, 11:00, 13:00, 18:00 and 21:00 UK.
+- **NEWS RUN: stopped by the owner on 6 Dec 2026 (low reach). Make no news posters unless the owner turns it back on.** (Was: daily about 06:13 UK) makes **today's** 5 news posters and schedules them for 08:00, 11:00, 13:00, 18:00 and 21:00 UK.
 
 The owner asked for this daily automation and for the posts to be scheduled without checking with them each day.
 Never post anything outside this plan. If something is unclear or broken, do the safe part, skip the rest and say so in the final message.
