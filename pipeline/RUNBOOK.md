@@ -74,9 +74,9 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
    If the download is refused (403 or proxy), **stop the video part**: the owner must allow `elevenlabsusercontent.com` in Claude's network settings. Say so in the final message.
    Then run `~/.faceless-shorts/venv/bin/python pipeline/assemble_voice.py <project> s01.mp3 s02.mp3 …`. This writes `data/narration.wav`, `lines.json` and `words.json` with exact timing.
 5. **Build.**
-   - **Tall Tale:** copy `pipeline/kit` to `~/faceless-shorts/epNN/`. It already has the cart, `badges.js` (`badge`, `stampMark`, `gauge`, `rain`), lemonade/umbrella carts and weather. Use `example-shots-*.js` as patterns.
-   - **Deep Dive / Night File:** use the skill's `new_video.sh <style> epNN`.
-   - Use new sets, props, camera moves and characters each time, so no two videos look alike.
+   - **Same animation pattern every video (owner's rule):** every video is **Tall Tale 3D**, built from `pipeline/kit` exactly like ep01 and ep02 (`media/2026-12-05/`): same flat 2D cartoon people in the sunny 3D world, same one-word pop captions, same badges/stamps/gauges, same camera pacing and transitions. Never use Deep Dive, Night File or any other style, whatever an entry says.
+   - Copy `pipeline/kit` to `~/faceless-shorts/epNN/`. It already has the cart, `badges.js` (`badge`, `stampMark`, `gauge`, `rain`), lemonade/umbrella carts and weather. Use `example-shots-*.js` as patterns.
+   - Only the story changes: new props, shop or set dressing and characters that fit the topic. Keep the look and the animation style the same so the page has one recognisable style.
    Then run `node tools/capture.mjs check`, then `cues`, then `~/.faceless-shorts/venv/bin/python tools/mix.py .`.
 6. **QA.** Render `SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024' node tools/capture.mjs sheet review/all.jpg 1 8` and look at every frame. Check:
    - nothing covers a face
