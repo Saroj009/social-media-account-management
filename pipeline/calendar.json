@@ -62,7 +62,8 @@
    "style": "night-file",
    "format": "secret reveal",
    "cta": "follow",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 4,
@@ -91,7 +92,8 @@
    "style": "night-file",
    "format": "myth-buster",
    "cta": "Q:Would you still start a business? Yes or no in the comments.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 6,
@@ -120,7 +122,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:iPhone or Android, and why? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 8,
@@ -134,7 +137,8 @@
    "style": "tall-tale",
    "format": "countdown",
    "cta": "Q:Which one would you try first? Comment 1, 2 or 3.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 9,
@@ -163,7 +167,8 @@
    "style": "deep-dive",
    "format": "camera journey",
    "cta": "follow",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 11,
@@ -177,7 +182,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Salary or ownership: which would you choose? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 12,
@@ -191,7 +197,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "save",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 13,
@@ -220,7 +227,8 @@
    "style": "deep-dive",
    "format": "explainer",
    "cta": "Q:What's the hardest decision you've made at work? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 15,
@@ -234,7 +242,8 @@
    "style": "deep-dive",
    "format": "secret reveal",
    "cta": "Q:Did you know this? Yes or no in the comments.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 16,
@@ -263,7 +272,8 @@
    "style": "tall-tale",
    "format": "quiz",
    "cta": "Q:Quiz: the stand sold $100 and spent $70. What's the profit? Comment your answer.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 18,
@@ -277,7 +287,8 @@
    "style": "night-file",
    "format": "case study",
    "cta": "Q:Which takeover do you think was the smartest? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 19,
@@ -306,7 +317,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:Which tax annoys you the most? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 21,
@@ -320,7 +332,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Which business would you rather own? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 22,
@@ -349,7 +362,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Would you buy a franchise? Yes or no below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 24,
@@ -363,7 +377,8 @@
    "style": "deep-dive",
    "format": "case study",
    "cta": "Q:Would you want to work for a boss like that? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 25,
@@ -392,7 +407,8 @@
    "style": "deep-dive",
    "format": "explainer",
    "cta": "save",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 27,
@@ -406,7 +422,8 @@
    "style": "night-file",
    "format": "case study",
    "cta": "Q:What's an idea you think nobody needs? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 28,
@@ -420,7 +437,8 @@
    "style": "deep-dive",
    "format": "camera journey",
    "cta": "Q:How big is the team you work in? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 29,
@@ -434,7 +452,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Are you saving or paying off debt right now? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 30,
@@ -463,7 +482,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:What's the worst interest rate you've seen? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 32,
@@ -477,7 +497,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Best boss you ever had: what made them great? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 33,
@@ -506,7 +527,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:What's your business idea? Tell us below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 35,
@@ -520,7 +542,8 @@
    "style": "deep-dive",
    "format": "secret reveal",
    "cta": "Q:Have you ever switched phone brands? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 36,
@@ -534,7 +557,8 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:What makes a great teammate? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 37,
@@ -548,7 +572,8 @@
    "style": "night-file",
    "format": "secret reveal",
    "cta": "Q:Should this be allowed? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 38,
@@ -562,7 +587,8 @@
    "style": "night-file",
    "format": "story",
    "cta": "save",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 39,
@@ -591,7 +617,8 @@
    "style": "deep-dive",
    "format": "camera journey",
    "cta": "Q:Which country should we explain next? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 41,
@@ -620,7 +647,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "save",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 43,
@@ -634,7 +662,8 @@
    "style": "tall-tale",
    "format": "countdown",
    "cta": "Q:Which step are you on? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 44,
@@ -663,7 +692,8 @@
    "style": "tall-tale",
    "format": "countdown",
    "cta": "Q:Which model is the best? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 46,
@@ -677,7 +707,8 @@
    "style": "deep-dive",
    "format": "explainer",
    "cta": "Q:Would you invest in startups? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 47,
@@ -691,7 +722,8 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:Try it on a decision you're facing. Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 48,
@@ -720,7 +752,8 @@
    "style": "deep-dive",
    "format": "camera journey",
    "cta": "Q:Which country do you think is richest per person? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   },
   {
    "ep": 50,
@@ -734,7 +767,8 @@
    "style": "night-file",
    "format": "case study",
    "cta": "Q:What's the worst business deal you know? Comment below.",
-   "status": "todo"
+   "status": "todo",
+   "joke": true
   }
  ]
 }
