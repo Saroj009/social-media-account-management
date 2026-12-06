@@ -86,8 +86,17 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Which price rise shocked you most this year? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-06/ep04-why-your-10-buys-less-every-year.mp4",
+   "dueAt": "2026-12-06T15:00:00+00:00",
+   "hook": "Your ten dollars is shrinking, and nobody touched it.",
+   "pun": "Your ten-dollar bill looks the same, it just doesn't go as long as it used to.",
+   "buffer": {
+    "facebook": "6b15658db4760ec00e83575a",
+    "instagram": "6b15658e1835e1e9e953e69e",
+    "youtube": "6b15658e8f3fff7d72f8f17f"
+   }
   },
   {
    "ep": 5,
