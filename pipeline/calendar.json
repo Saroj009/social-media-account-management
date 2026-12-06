@@ -62,8 +62,17 @@
    "style": "night-file",
    "format": "secret reveal",
    "cta": "follow",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-06/ep03-mcdonalds-is-secretly-a-property-company.mp4",
+   "dueAt": "2026-12-06T03:00:00+00:00",
+   "hook": "Stop calling McDonald's a burger company.",
+   "pun": "It's like a marriage where you do all the cooking, and they keep the house.",
+   "buffer": {
+    "facebook": "6b14bdc41c202fc1dc42529d",
+    "instagram": "6b14bdc56f7991d6c50078d8",
+    "youtube": "6b14bdc5b4760ec00e34f6c0"
+   }
   },
   {
    "ep": 4,
