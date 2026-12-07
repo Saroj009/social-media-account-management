@@ -143,9 +143,11 @@
    "pun": "Honestly, your money gets around more than you do.",
    "buffer": {
     "instagram": "6b16f0cb6e5e5c39661a4f0e",
-    "youtube": "6b16f0cc5606304cbb0b2805"
+    "youtube": "6b16f0cc5606304cbb0b2805",
+    "tiktok": "6b1704e235962ff45d50b791"
    },
-   "skipped": "facebook: no Facebook channel connected in Buffer on 7 Dec (channels are TikTok, YouTube, Instagram); TikTok not posted (owner's rule)"
+   "skipped": "facebook: no Facebook channel connected in Buffer on 7 Dec (channels are TikTok, YouTube, Instagram)",
+   "tiktok_note": "TikTok added at the owner's request on 7 Dec, scheduled 19:22 UK"
   },
   {
    "ep": 7,
