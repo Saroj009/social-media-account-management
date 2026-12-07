@@ -17,7 +17,7 @@ Never post anything outside this plan. If something is unclear or broken, do the
 | Public media URL | `https://raw.githubusercontent.com/Saroj009/social-media-account-management/videos/media/<YYYY-MM-DD>/<file>` |
 | Voice | ElevenLabs **BRITISH MAN SAROJ**, voice_id `j7EEVXzzmbKgeowZgs1t`, model `eleven_v4`, `generations_count: 1`. **No other voice, ever.** |
 | Buffer organization | `6b12014eb881013c4406ac5a` ("My organization"), free plan: 3 channels, 10 queued posts per channel |
-| Channels | Facebook `6b1204eb8541f09ecb39f4e4`, Instagram `6b12f6d48541f09ecb466d33`, YouTube `6b12f6f48541f09ecb466ebb`. **Never post to TikTok** (the owner uploads TikTok by hand). Call `list_channels` to confirm. |
+| Channels | TikTok `6b12f7548541f09ecb4673ca`, Instagram `6b12f6d48541f09ecb466d33`, YouTube `6b12f6f48541f09ecb466ebb`, Facebook `6b1204eb8541f09ecb39f4e4` (not connected in Buffer on 7 Dec). **Videos go to TikTok too (owner's rule from 7 Dec 2026), always with the AI label.** Call `list_channels` to confirm; skip any channel that isn't connected and say so in the final message. News posters: Facebook and Instagram only. |
 | Time zone | Europe/London. Use `get_account` `currentTime` for the UTC offset (+00:00 in winter) |
 
 ## Currency (owner's rule, every video and poster)
@@ -33,7 +33,7 @@ Every post made through Buffer must carry the AI-generated label wherever Buffer
 
 - Instagram: `instagram.isAiGenerated: true`
 - YouTube: `youtube.isAiGenerated: true`
-- TikTok, if connected later: `tiktok.isAiGenerated: true` (video posts)
+- TikTok: `tiktok.isAiGenerated: true` (every video post)
 
 Buffer has no AI-label field for Facebook. For Facebook, end the caption with the line `AI-assisted content`.
 
@@ -90,11 +90,12 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
    Make the upload copy with `-c:v libx264 -crf 25 -preset veryfast -c:a aac -b:a 128k -movflags +faststart` (aim for under 20 MB). Save a cover frame as JPG.
 8. **Publish the files.** Copy to `media/<date>/epNN-<slug>.mp4` and `.jpg` in the repo, commit and push.
    Check the link with `curl -sI <raw url>`, which must return 200.
-9. **Schedule in Buffer.** Use `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <today>T<the entry's time>:00+00:00` (12:30 or 19:00). Pass the video as `assets: [{video: {url, metadata: {title}}}]`.
+9. **Schedule in Buffer** on every connected channel: TikTok, Instagram, YouTube and Facebook. Use `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <today>T<the entry's time>:00+00:00` (12:30 or 19:00). Pass the video as `assets: [{video: {url, metadata: {title}}}]`.
    If that time has passed, or is less than 5 minutes away, when the video is ready, use 10 minutes from now instead and say so in the final message.
 
    | Platform | Metadata | Text |
    |---|---|---|
+   | TikTok | `tiktok: {title: <hook>, isAiGenerated: true}` | 1-2 line hook + the question or CTA + 5-6 hashtags (incl. #fyp) |
    | Facebook | `facebook: {type: reel}` | 2-line hook + the question + 4 hashtags + `AI-assisted content` |
    | Instagram | `instagram: {type: reel, shouldShareToFeed: true, isAiGenerated: true}` (no firstComment: Buffer's free plan refuses it) | caption + 8–10 hashtags |
    | YouTube | `youtube: {type: short, title: <≤60 chars>, categoryId: "27", madeForKids: false, privacy: public, isAiGenerated: true}` | description ends with `#shorts` |
