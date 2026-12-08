@@ -161,8 +161,23 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:iPhone or Android, and why? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-08/ep07-why-apple-can-charge-more.mp4",
+   "dueAt": "2026-12-08T12:30:00+00:00",
+   "hook": "Apple sells one in five phones on Earth, but takes half of all the money.",
+   "pun": "Honestly, it's less a phone, more a relationship. And the breakup is expensive.",
+   "buffer": {
+    "tiktok": "6b17df452ad9763be73335fd",
+    "instagram": "6b17df461c781cfeae6d9bc1",
+    "youtube": "6b17df4607c0aaa851d5b125"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 8 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Counterpoint Research via 9to5Mac, 5 Nov 2026 (Q3 2026: Apple 21% of shipments, about half of revenue, iPhone ASP $1,031)",
+    "Counterpoint via MacRumors, 12 Jan 2026 (Apple 20% of 2025 shipments)",
+    "MacRumors, 9 Sep 2026 (iPhone 18 Pro $1,199, Pro Max $1,299)"
+   ]
   },
   {
    "ep": 8,
