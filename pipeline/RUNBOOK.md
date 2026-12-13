@@ -47,7 +47,7 @@ Buffer has no AI-label field for Facebook. For Facebook, end the caption with th
 
 ## VIDEO RUN
 
-1. **Pick ONE video.** In `pipeline/calendar.json`, take the single entry whose `date` is today (UK), whose `status` is `todo` and whose `time` is the next slot at or after now (UK), at most 4 hours away. Video slots are 12:30 and 19:00 from 7 Dec 2026 (one video a day at 19:00 from 25 Dec).
+1. **Pick ONE video.** In `pipeline/calendar.json`, take the single entry whose `date` is today (UK), whose `status` is `todo` and whose `time` is the next slot at or after now (UK), at most 4 hours away. Video slots are 12:30 and 19:00 (some days have only the 19:00 video); the entry's `time` is the slot. Paused 8–13 Dec 2026; remaining videos moved to start 14 Dec.
    If there is none, stop. Never make a video for another slot or another day, and never make two in one run.
 2. **Check credits.** Call ElevenLabs `account_get_usage`. You need about 800 characters per video (`character_limit - character_count`).
    If there isn't enough, make only what fits and tell the owner in the final message.
