@@ -191,8 +191,23 @@
    "style": "tall-tale",
    "format": "countdown",
    "cta": "Q:Which one would you try first? Comment 1, 2 or 3.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-14/ep08-3-ways-to-start-a-business-with-almost-0.mp4",
+   "dueAt": "2026-12-14T19:00:00+00:00",
+   "hook": "Microsoft started by pitching software that didn't exist yet.",
+   "pun": "Honestly, it's getting them to commit before you've even made a move.",
+   "buffer": {
+    "tiktok": "6b202c70ea9de937a923a340",
+    "instagram": "6b202c7a9c66626651ca63c3",
+    "youtube": "6b202c7bea9de937a923a50c"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 14 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Wikipedia, 'Altair BASIC': Gates and Allen told MITS they were developing a BASIC interpreter they had not yet written and had no Altair to test on; demo March 1975; MITS agreed to distribute it",
+    "Microsoft Learn, 'History of Microsoft 1975': MITS was Microsoft's first customer; licence signed 22 July 1975",
+    "MBDA (mbda.gov) citing a 2009 Kauffman Foundation study: average cost of starting a business from scratch just over $30,000"
+   ]
   },
   {
    "ep": 9,
