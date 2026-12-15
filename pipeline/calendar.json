@@ -221,8 +221,24 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:What do you always end up buying extra? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-15/ep09-why-milk-is-at-the-back.mp4",
+   "dueAt": "2026-12-15T12:30:00+00:00",
+   "hook": "Every extra fifty-five feet you walk in a supermarket costs you about a dollar.",
+   "pun": "Honestly, the milk's playing hard to get, and you're paying for the chase.",
+   "buffer": {
+    "tiktok": "6b211cf24186152184b651a5",
+    "instagram": "6b211cfd996b3ffcc03a28c9",
+    "youtube": "6b211cfeba898fe7ad5852c6"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 15 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Hui, Inman, Huang & Suher, 'The Effect of In-Store Travel Distance on Unplanned Spending', Journal of Marketing 77(2), March 2013: coupon far from the planned path $21.29 unplanned spending vs $13.83 near it",
+    "NYU Stern press release, 13 Mar 2013, on the same study: an extra 55 feet of walking generates around $1 in unplanned spending",
+    "NPR Planet Money transcript, 1 Aug 2014, 'Everyone Goes To The Store To Get Milk. So Why's It Way In The Back?': walk-past theory (Michael Pollan) vs cold chain / trucks deliver to the back (Russ Roberts); consultant Burt Flickinger: all of the above",
+    "University of Notre Dame News, June 2015 (Gilbride et al.): shoppers are more likely to make unplanned purchases later in the trip; candy is located close to the checkout"
+   ]
   },
   {
    "ep": 10,
