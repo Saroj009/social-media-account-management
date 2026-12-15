@@ -252,8 +252,25 @@
    "style": "tall-tale",
    "format": "camera journey",
    "cta": "follow",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-15/ep10-what-happens-when-you-buy-one-share.mp4",
+   "dueAt": "2026-12-15T19:00:00+00:00",
+   "hook": "You buy one share on an app, and your name isn't on it.",
+   "pun": "And honestly, size doesn't matter. It's how long you hold it.",
+   "buffer": {
+    "tiktok": "6b217e08f46edf88eea5b33d",
+    "instagram": "6b217e12123295355f1527e9",
+    "youtube": "6b217e13123295355f1527ec"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 15 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "SEC press release 2022-225 (14 Dec 2022), proposed order competition rule: retail brokers route more than 90 percent of individual investors' marketable orders to a small group of off-exchange dealers",
+    "American Banker, 27 Jul 2016: nearly all publicly traded US equities are owned on paper by Cede & Co., not by the investors themselves",
+    "SEC briefing paper, Roundtable on Proxy Voting Mechanics (2007): about 85% of exchange-traded securities are held by intermediaries; DTC is record holder of the vast majority of street-name securities; brokers' books record the investor as beneficial holder",
+    "DTCC press release, 18 Jun 2025: DTC assets under custody passed $100 trillion",
+    "FINRA, 'Know the Facts About Direct Registered Shares' (12 Jul 2023): street-name shares are registered under an intermediary's name while its records show you as the beneficial owner; direct registration puts them in your own name"
+   ]
   },
   {
    "ep": 11,
