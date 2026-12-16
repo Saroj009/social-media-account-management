@@ -316,8 +316,24 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "save",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-16/ep12-what-is-a-business-model-ice-cream-van.mp4",
+   "dueAt": "2026-12-16T19:00:00+00:00",
+   "hook": "This guy got rich on ice cream, without selling a single cone.",
+   "pun": "Honestly, he's done with one-cone stands. He wants commitment.",
+   "buffer": {
+    "tiktok": "6b22d0253181e40102b6202b",
+    "instagram": "6b22d0312c4d4e4a72e4e2a4",
+    "youtube": "6b22d0313181e40102b624aa"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 16 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "mistersoftee.com franchise page (read 16 Dec 2026): 625 franchised trucks in 18 states, owned and operated by franchisees",
+    "Entrepreneur, Mister Softee franchise directory page: 624 units; initial franchise fee $7,500; royalty fee $3.5K a year",
+    "Philadelphia Magazine, July 2021: America's oldest and largest franchisor of soft ice-cream trucks; over 640 trucks, about 275 franchisees; company earns royalties and sells supplies",
+    "Arithmetic: $10 a month x 12 = $120 a year; the $3 cone and $10 cone club are made-up examples"
+   ]
   },
   {
    "ep": 13,
