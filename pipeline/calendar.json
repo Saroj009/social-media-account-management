@@ -347,8 +347,25 @@
    "style": "tall-tale",
    "format": "experiment",
    "cta": "Q:Small, medium or large: which do you buy? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-17/ep13-the-cinema-popcorn-trick.mp4",
+   "dueAt": "2026-12-17T12:30:00+00:00",
+   "hook": "The medium popcorn is a trap, and it could cost you four dollars a movie.",
+   "pun": "Honestly, the medium's just the wingman, making sure you go home with the big one.",
+   "buffer": {
+    "tiktok": "6b23c216f2bd8d8bcf99e7da",
+    "instagram": "6b23c222f2bd8d8bcf99e8eb",
+    "youtube": "6b23c224419d8358ededf06e"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 17 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "The Decision Lab, 'Decoy effect' (updated 2 Nov 2026): informal National Geographic experiment; small $3, medium $6.50, large $7; few bought the large until the medium was added",
+    "Entrepreneur, 15 Nov 2017, '4 Psychological Techniques That Can Improve Your Product Pricing': National Geographic Channel popcorn test, same prices; with the medium added most people took the most expensive popcorn",
+    "Market Fit, 'The psychology of popcorn pricing': National Geographic Brain Games; the majority chose small without the medium, a much higher number chose large with it",
+    "AMC Entertainment, Form 8-K exhibit 99.1 (Q4 and full year 2025 results): food and beverage revenue $1,671.3m, food and beverage costs $327.0m = 19.6 cents per dollar",
+    "Huber, Payne & Puto (JMR 2014) and Frederick, Lee & Baskin (JMR 2014): the decoy (attraction) effect is real in tests but can be weak in real shops"
+   ]
   },
   {
    "ep": 14,
