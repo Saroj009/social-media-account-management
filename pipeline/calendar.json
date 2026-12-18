@@ -411,8 +411,24 @@
    "style": "tall-tale",
    "format": "secret reveal",
    "cta": "Q:Did you know this? Yes or no in the comments.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-18/ep15-amazons-biggest-profit-isnt-shopping.mp4",
+   "dueAt": "2026-12-18T12:30:00+00:00",
+   "hook": "Amazon's biggest profit doesn't come from shopping. (on screen: AMAZON'S PROFIT ISN'T SHOPPING!)",
+   "pun": "Sorry to break it to you, but Amazon's been seeing other people... lots of them.",
+   "buffer": {
+    "tiktok": "6b250f76ca3630c14d7902d7",
+    "instagram": "6b250f7fd38ef6b5393400ef",
+    "youtube": "6b250f8047b7af46067a4b0b"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 18 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Amazon.com Q3 2026 results, SEC Form 8-K Exhibit 99.1 (29 Oct 2026): net sales $201,944M; AWS segment sales $45,984M (22.8%), AWS operating income $17,773M of $28,076M total (63.3%); AWS operating margin 38.7%",
+    "Same release: North America operating income $8,723M on $112,852M sales; International $1,580M on $43,108M; stores segments combined (8,723 + 1,580) / (112,852 + 43,108) = 6.6 cents per dollar",
+    "aboutamazon.com Q3 2026 earnings report (29 Oct 2026): AWS sales up 39% to $46.0B; AWS operating income $17.8B; operating income $28.1B",
+    "AWS customer case study, Netflix (aws.amazon.com/solutions/case-studies/netflix): AWS provides Netflix with compute, storage and infrastructure"
+   ]
   },
   {
    "ep": 16,
