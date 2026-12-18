@@ -442,8 +442,23 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "save",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-18/ep16-the-money-snowball.mp4",
+   "dueAt": "2026-12-18T19:00:00+00:00",
+   "hook": "Waiting ten years to invest can cost you over a quarter of a million dollars. (on screen: WAITING 10 YEARS / COST $250,000+)",
+   "pun": "See, give your money some privacy, and it starts making babies.",
+   "buffer": {
+    "tiktok": "6b25727d81f4f96425dc4dbb",
+    "instagram": "6b25728781f4f96425dc5626"
+   },
+   "skipped": "youtube: Buffer refused it (limit reached: YouTube allows 1 scheduled post a day; ep15 at 12:30 used it). facebook: no Facebook channel connected in Buffer on 18 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "McKinsey, 'Prime Numbers: Markets will be markets' (4 Aug 2022), citing Jeremy Siegel, Stocks for the Long Run: since about 1800 stocks have returned 6.5 to 7.0 percent a year after inflation; S&P 500 1996-2022 9% nominal, 6.8% real",
+    "Fortune, 12 Dec 2026, 'Warren Buffett made 99.9% of his $157.5 billion fortune after age 50' (Carson Group analysis; Forbes estimate)",
+    "Entrepreneur, 13 Aug 2025, citing Barron's: Buffett amassed close to 95% of his personal wealth after age 65",
+    "Arithmetic: $200 a month at 7% a year, age 25 to 65 (40 years) = about $494,000 (effective 7%) to $525,000 (7%/12 monthly); age 35 to 65 (30 years) = about $234,000 to $244,000; money put in $96,000 vs $72,000 = $24,000 more; gap about $260,000 to $281,000"
+   ]
   },
   {
    "ep": 17,
