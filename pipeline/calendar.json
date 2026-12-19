@@ -472,8 +472,24 @@
    "style": "tall-tale",
    "format": "quiz",
    "cta": "Q:Quiz: the stand sold $100 and spent $70. What's the profit? Comment your answer.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-19/ep17-profitable-but-broke.mp4",
+   "dueAt": "2026-12-19T12:30:00+00:00",
+   "hook": "This lemonade stand made a profit, and still went broke. (on screen: PROFITABLE... / BUT BROKE?!)",
+   "pun": "Honestly, it's not the size of your revenue that matters. It's what you keep.",
+   "buffer": {
+    "tiktok": "6b26612426775268ff45db43",
+    "instagram": "6b26612da35e6e409dba76a4",
+    "youtube": "6b26612da35e6e409dba76a5"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 19 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "JPMorgan Chase Institute, 'Cash is King: Flows, Balances, and Buffer Days' (September 2016): 'The median small business holds 27 cash buffer days in reserve'; 25th percentile 13 days; sample of 597,000 US small businesses with Chase Business Banking accounts",
+    "JPMorgan Chase Institute press release, 21 Sep 2016, 'JPMorgan Chase Institute Unveils New Data on the Financial Health of US Small Businesses': Finding Three, median small business holds 27 cash buffer days",
+    "NFIB, 'Most small businesses can't survive a month without incoming money': the median small business maintains enough cash to withstand 27 days without additional income (citing the JPMorgan Chase Institute study)",
+    "Arithmetic (made-up lemonade-stand example): 200 cups x $1 = $200 revenue; $200 - $150 costs = $50 profit; half paid with IOUs = $100 cash in, less than the $150 supplier bill; quiz $100 - $70 = $30"
+   ]
   },
   {
    "ep": 18,
