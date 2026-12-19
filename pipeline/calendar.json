@@ -503,8 +503,28 @@
    "style": "tall-tale",
    "format": "case study",
    "cta": "Q:Which takeover do you think was the smartest? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-19/ep18-why-big-companies-buy-other-companies.mp4",
+   "dueAt": "2026-12-19T19:00:00+00:00",
+   "hook": "Facebook agreed to pay a billion dollars for an app with thirteen employees. (on screen: $1 BILLION / FOR 13 PEOPLE?!)",
+   "pun": "Why fight your rival, when you can just get into bed with it?",
+   "buffer": {
+    "tiktok": "6b26c4788853afb10bd8c8c0",
+    "instagram": "6b26c480544619e160b00f79",
+    "youtube": "6b26c481425e7504c44caaf8"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 19 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "NPR, 9 Apr 2012, 'Facebook Is Buying Instagram': approximately $1 billion in stock and cash; 'According to TechCrunch, Instagram has 13 employees'",
+    "Fortune, 19 Apr 2016: Instagram 'had just 13 full-time employees' and 30 million users when bought; final value closed at $715 million because Facebook's stock fell (so the narration says 'agreed to pay')",
+    "eWeek / NPR / Fortune, 9-10 Oct 2006: Google buys YouTube for $1.65 billion in stock",
+    "MediaPost, 4 Feb 2026 and Verdict/Yahoo Finance (Alphabet Q4 2025 results): YouTube's full-year revenue, ads plus subscriptions, surpassed $60 billion in 2025",
+    "Amazon press release, SEC Form 8-K Exhibit 99.1, 16 Jun 2017: Whole Foods for $42 a share, about $13.7 billion; 'more than 460 stores in the United States, Canada, and the United Kingdom'; AP, 28 Aug 2017: deal completed, 'more than 465 physical stores'",
+    "TechCrunch, 26 Jan 2014: Google acquires London AI start-up DeepMind for more than $500 million; TechCrunch and Fortune, 9 Oct 2024: DeepMind CEO Demis Hassabis shared the 2024 Nobel Prize in Chemistry (with John Jumper and David Baker)",
+    "US House Judiciary antitrust subcommittee documents (2020) and FTC v. Meta coverage: in 2012 emails Mark Zuckerberg worried fast-growing Instagram could be disruptive to Facebook before buying it",
+    "Pension link: Meta, Alphabet and Amazon are among the largest S&P 500 companies, held by most index funds that pensions and 401(k)s use"
+   ]
   },
   {
    "ep": 19,
