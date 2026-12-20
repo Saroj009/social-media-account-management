@@ -569,8 +569,25 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:Which tax annoys you the most? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-20/ep20-how-do-countries-make-money.mp4",
+   "dueAt": "2026-12-20T19:00:00+00:00",
+   "hook": "Eighty-six cents of every tax dollar America collects come from taxing people like you. (on screen: 86¢ OF EVERY TAX $1 / COMES FROM YOU?!; cover: 86¢ COMES FROM YOU?!)",
+   "pun": "Every payday, Uncle Sam gets lucky before you do.",
+   "buffer": {
+    "tiktok": "6b28173d78d95f3ab2064955",
+    "instagram": "6b281746c7a6e541bd52e468",
+    "youtube": "6b2817470a2e7b2b42869129"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 20 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "CBO, Monthly Budget Review: Summary for Fiscal Year 2026 (9 Nov 2026), cbo.gov/publication/61986 and 61986-MBR.pdf, Table 2: FY2026 receipts $5,403B; individual income taxes $2,846B; payroll taxes $1,812B; corporate income taxes $381B; customs duties $173B; other $191B",
+    "Arithmetic: (2,846 + 1,812) / 5,403 = 86.2% (86 cents of every tax dollar from taxes on individuals' income and pay); 381 / 5,403 = 7.1% (7 cents from corporate income tax)",
+    "Same CBO report, Table 1: FY2026 outlays $7,396B (7.4 trillion), receipts $5,403B (5.4 trillion), deficit $1,992B ('the federal budget deficit totaled $2.0 trillion')",
+    "Same CBO report, Table 3: FY2026 net interest on the public debt $1,142B vs Department of Defense military spending $917B",
+    "IRS Publication 15 (irs.gov/publications/p15): employers withhold federal income tax and Social Security/Medicare (payroll) taxes from employees' pay; EIA FAQ (eia.gov/tools/faqs/faq.php?id=10): federal excise tax on gasoline 18.4 cents per gallon; customs duties = tariffs on imports (CBO Table 2)"
+   ]
   },
   {
    "ep": 21,
