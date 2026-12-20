@@ -538,8 +538,24 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "save",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-20/ep19-how-investors-make-money-from-startups.mp4",
+   "dueAt": "2026-12-20T12:30:00+00:00",
+   "hook": "One investor turned half a million dollars into over a billion. (on screen: $500K INTO / $1 BILLION?!)",
+   "pun": "Investors are like a bad date: planning their exit from day one.",
+   "buffer": {
+    "tiktok": "6b27b4e5ba690c34a13bed5c",
+    "instagram": "6b27b4ee425e7504c49c02d3",
+    "youtube": "6b27b4eeba690c34a13bef7f"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 20 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Fortune, 1 Jul 2025, 'Billionaire PayPal cofounder Peter Thiel was Facebook's first outside investor': 'first coughed up $500,000 in 2004 for a 10% stake in the company, just months into its creation'",
+    "CNNMoney, 20 Aug 2012, 'Peter Thiel sells most of his Facebook stake': sold 16.8 million shares in the IPO netting $640 million and 20 million shares worth $395.8 million after the lockup; 'took Thiel's total Facebook cash-out to just over $1 billion'; 'turning his initial $500,000 investment into more than $1 billion in cash'",
+    "Arithmetic (made-up pizza example): $100,000 for 10% values the company at $1 million; 10% of $10 million = $1 million (before later dilution)",
+    "Equity investors own shares rather than a loan, so there is no interest or repayment; they cash in at an exit (sale to a bigger company, or a stock-market listing/IPO), as Thiel did at Facebook's 2012 IPO"
+   ]
   },
   {
    "ep": 20,
