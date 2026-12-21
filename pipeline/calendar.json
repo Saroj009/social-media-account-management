@@ -632,8 +632,24 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:What would you pitch? Tell us in the comments.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-21/ep22-half-of-shark-tank-deals-never-happen.mp4",
+   "dueAt": "2026-12-21T19:00:00+00:00",
+   "hook": "Half the deals on Shark Tank never actually happen. (on screen: HALF THE DEALS / NEVER HAPPEN?!)",
+   "pun": "Everyone looks good on TV... until the sharks ask to see your assets.",
+   "buffer": {
+    "tiktok": "6b29675fa56bea5a802e79e2",
+    "instagram": "6b29676b41d6af49db6a70ff"
+   },
+   "skipped": "youtube: Buffer refused it (limit reached: YouTube allows 1 scheduled post a day; ep21 at 12:30 used it). facebook: no Facebook channel connected in Buffer on 21 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Forbes, Jemima McEvoy, Jan 2023, 'Inside The Secretive World Of Shark Tank Deals' (read via Forbes Colombia edition, 10 Jan 2023): of 112 companies offered deals in seasons 8-13 that responded, about half of the deals never closed and another 15% ended on different terms; investor due diligence starts after the handshake; exposure itself was worth it 'with or without a deal'. https://forbes.co/emprendedores/dentro-del-mundo-secreto-de-las-ofertas-de-shark-tank-quienes-son-los-verdaderos-ganadores",
+    "Business Matters, 22 Feb 2015: analysis by Tiger Mobiles of Dragons' Den series 1-11: 76 of 153 on-screen deals never paid out ('Half of Dragons' Den investments fall through after the show'). https://bmmagazine.co.uk/news/not-actually-in-half-of-dragons-den-investments-fall-through-after-the-show/",
+    "Inc./Business Insider, 27 Oct 2015: the on-air handshake 'isn't anything binding'; the Sharks' teams do due diligence on each company after filming. https://www.inc.com/business-insider/what-happens-after-a-deal-is-made-on-shark-tank.html",
+    "Ring: founder Jamie Siminoff pitched Doorbot on Shark Tank in 2013, declined the one offer made and left without a deal (Wikipedia, Ring (company), citing MarketWatch and Forbes); Amazon's 10-K for 2018 lists $839 million cash paid for Ring, net of cash acquired (GeekWire, 4 Feb 2019). https://www.geekwire.com/2019/new-filing-amazon-spent-1-65b-acquisitions-2018-headlined-ring-pillpack-deals/",
+    "Arithmetic (made-up pitch): $100,000 for 5% values the company at $2,000,000; $100,000 for 25% values it at $400,000; difference $1,600,000"
+   ]
   },
   {
    "ep": 23,
