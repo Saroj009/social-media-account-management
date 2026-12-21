@@ -601,8 +601,24 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Which business would you rather own? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-21/ep21-your-grocery-store-keeps-2-of-your-100.mp4",
+   "dueAt": "2026-12-21T12:30:00+00:00",
+   "hook": "Spend a hundred dollars on groceries, and the store keeps about two. (on screen: YOUR $100 SHOP / THEY KEEP $2?!)",
+   "pun": "Poor guy: strangers squeeze his melons all day, for just two percent.",
+   "buffer": {
+    "tiktok": "6b2908d502c884cfeaf99b51",
+    "instagram": "6b2908de757db72e6df32d70",
+    "youtube": "6b2908df7730a6ffb0dfe080"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 21 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "FMI (The Food Industry Association), Supermarket Facts: 'The average net profit for food retailers in 2025 is 2.1%.' https://www.fmi.org/our-research/supermarket-facts ; also FMI newsroom, 7 Jul 2026, 77th annual Food Retailing Industry Speaks: profit margins 'up slightly from the prior year at 2.1%'",
+    "Microsoft FY26 Q4 press release (year ended 30 Jun 2026): revenue $331.8 billion, GAAP net income $133.7 billion = 40.3% (non-GAAP $128.8 billion = 38.8%). https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast",
+    "Costco Q4 and fiscal 2026 press release (52 weeks ended 30 Aug 2026): total revenue $303,154M, net income $9,226M = 3.04%; merchandise costs $264,279M; inventories $19,324M (2026) and $18,116M (2025). https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Operating-Results/default.aspx",
+    "Arithmetic: $5 loss / 2.1% net margin = $238 of sales (about $240); Costco stock turn = 264,279 / average inventory 18,720 = 14.1 times a year"
+   ]
   },
   {
    "ep": 22,
