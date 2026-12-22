@@ -663,8 +663,26 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:Would you buy a franchise? Yes or no below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-22/ep23-mcdonalds-wants-750k-of-your-cash.mp4",
+   "dueAt": "2026-12-22T12:30:00+00:00",
+   "hook": "You need seven hundred and fifty thousand dollars in cash, just to be allowed to buy a McDonald's. (on screen: $750,000 CASH / JUST TO BUY IN?!; cover: $750K TO BUY IN?!)",
+   "pun": "You do the grilling, and McDonald's gets a piece of your buns.",
+   "buffer": {
+    "tiktok": "6b2a553b4922e6db937e3cba",
+    "instagram": "6b2a553c0ae31c9840a0d098",
+    "youtube": "6b2a553c0ae31c9840a0d09a"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 22 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "McDonald's USA, 'The cost of franchise ownership' (mcdonalds.com/us/en-us/us-franchising/costs.html, read 22 Dec 2026): 'we typically require that candidates have at least $750,000 (net) in non-borrowed unencumbered personal funds'",
+    "McDonald's 2026 Franchise Disclosure Document, Items 5-7 as reported by Franchise Chatter (11 Oct 2026, franchisechatter.com/2026/10/11/mcdonalds-franchise-review-2026-costs-fees-news-average-revenues-and-or-profits/) and VettedBiz (vettedbiz.com/resources/mcdonalds-franchise): initial franchise fee $45,000; total initial investment for a new traditional restaurant $1,472,000 to $2,807,000; service fee '5% or 4% of Gross Sales'; advertising 'not less than 4% of Gross Sales'",
+    "McDonald's 2026 FDD Item 19 note (via Franchise Chatter): 'The range of effective rent percentages in 2025 for franchised restaurants was 0.00% to 33.37%'",
+    "McDonald's USA franchising FAQ (mcdonalds.com/us/en-us/us-franchising/faq.html): 'We evaluate locations, acquire the property, and build the restaurant before awarding the franchise'; McDonald's is the franchisee's landlord (see also ep03)",
+    "QSR Magazine, QSR 50 2026 burger chains (qsrmagazine.com/story/qsr-50-2026-top-fast-food-burger-chains-ranked-by-sales/): McDonald's 2025 average sales per US unit $4,088,000 (FDD Item 19: franchised traditional restaurants $4,057,000)",
+    "Logic: the service fee, advertising and percentage rent are charged on gross sales, so McDonald's is paid before the owner's profit"
+   ]
   },
   {
    "ep": 24,
