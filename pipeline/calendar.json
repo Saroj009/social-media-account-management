@@ -696,8 +696,24 @@
    "style": "tall-tale",
    "format": "case study",
    "cta": "Q:Would you want to work for a boss like that? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-22/ep24-the-2-percent-rocket-trick.mp4",
+   "dueAt": "2026-12-22T19:17:00+00:00",
+   "hook": "A rocket's raw materials cost just two percent of its price. (on screen: ROCKET MATERIALS: / JUST 2% OF THE PRICE?!; cover: THE 2% ROCKET / TRICK?!)",
+   "pun": "His boosters now go all the way up, come down, and go again. (beat: a blushing spectator)",
+   "buffer": {
+    "tiktok": "6b2ac9f0203a5e256675f3bf",
+    "instagram": "6b2ac9fb24912a5a09356472"
+   },
+   "late": "posted at 19:17 instead of 19:00: ElevenLabs speech generation was refused ('Query rejected by admin query settings') from 17:20 to 18:40 UK, nothing charged; it worked again at 18:45",
+   "skipped": "youtube: Buffer refused it (limit reached: YouTube allows 1 scheduled post a day; ep23 at 12:30 used it). facebook: no Facebook channel connected in Buffer on 22 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Wired (UK), 24 Dec 2012, Chris Anderson interview 'Elon Musk's mission to Mars' (mirror read: wirednews.pages.dev/story/elon-musks-mission-to-mars): Musk went to Russia 'three times, in late 2001 and 2002, to see if I could purchase two inter-continental ballistic missiles'; 'They would have cost me $15 million to $20 million each'; materials 'Aerospace-grade aluminium alloys, some titanium, copper and carbon fibre'; 'the materials cost of a rocket was around two percent of the typical price'; Musk founded SpaceX in 2002",
+    "PBS NewsHour / AP, 16 Nov 2022, 'Musk gives Twitter workers until Thursday to decide to work long hours or leave': staff must be 'extremely hardcore', 'long hours at high intensity', reply 'until 5 p.m. Eastern on Thursday'; CBS News: the email was sent 'overnight on Wednesday' (so the deadline was the next day)",
+    "PBS NewsHour / AP, 18 Nov 2022: 'Hundreds of employees signaled they were leaving ahead of a Thursday deadline set by Musk'; CBS News, 18 Nov 2022: 'Hundreds of Twitter employees took Musk up on his offer to leave with severance pay'",
+    "Falcon 9 first-stage boosters land and fly again (reuse record of 37 flights for one booster reported by AIAA / Space.com, 25 Aug 2026; headline seen in search, no number used in the video)"
+   ]
   },
   {
    "ep": 25,
