@@ -758,8 +758,24 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "save",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-23/ep26-coke-didnt-bottle-your-coke.mp4",
+   "dueAt": "2026-12-23T19:00:00+00:00",
+   "hook": "The Coke in your hand probably wasn't bottled by Coca-Cola. (on screen: COKE DIDN'T / BOTTLE YOUR COKE?!; cover: same)",
+   "pun": "Two hundred partners, and they all know about each other. (beat: the Cola Co. boss blushes and sweats)",
+   "buffer": {
+    "tiktok": "6b2c09dd66616fbece8cad67",
+    "instagram": "6b2c09e728a704705db85b1b"
+   },
+   "skipped": "youtube: Buffer refused it (limit reached: YouTube allows 1 scheduled post a day; ep25 at 12:30 used it). facebook: no Facebook channel connected in Buffer on 23 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "The Coca-Cola Company, 'The Coca-Cola System' (coca-colacompany.com/about-us/coca-cola-system, read 23 Dec 2026): '200+ Bottling partners worldwide'; '950+ Production facilities'; 'our drinks reach people in over 200 countries'; 'First, we create the concentrates and syrups for our drinks'; local bottling partners 'mix, bottle and package the final beverages, then work with local businesses to get those drinks to you'; 'The Coca-Cola Company does not own, manage or control most local bottling companies.'",
+    "Coca-Cola investor relations, About (investors.coca-colacompany.com/about): 'sold across more than 200 countries and territories'; 'serves 2.2 billion drinks per day'",
+    "Coca-Cola press release, 15 Sep 2026, 'The Coca-Cola System: A 140-Year Legacy That Continues to Deliver for America' (investors.coca-colacompany.com/news-events/press-releases/detail/1171): 'its network of 61 bottling partners'; 'The Coca-Cola system operates through independent bottling partners'; 'Keeps 98 cents of every dollar spent on its beverage products in the U.S. economy'",
+    "The Takeout, 11 Apr 2026, 'The Only 3 Countries That Don't Officially Sell Coca-Cola' (thetakeout.com/2142160/only-two-countries-dont-officially-sell-coca-cola/): 'there are just three countries that don't officially sell Coca-Cola: Cuba, North Korea, and Russia'; Coca-Cola left Russia after 2022 and 'has stated it has no plans to return'",
+    "The Coca-Cola Company, 'How a campaign got its start Down Under' (coca-colacompany.com/about-us/history/how-a-campaign-got-its-start-down-under) and Campaign Brief, 'Coca-Cola Share a Coke (2011) via Ogilvy Sydney': Share a Coke began in Australia in 2011, printing popular first names on bottles"
+   ]
   },
   {
    "ep": 27,
