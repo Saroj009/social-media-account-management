@@ -789,8 +789,25 @@
    "style": "tall-tale",
    "format": "case study",
    "cta": "Q:What's an idea you think nobody needs? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-24/ep27-the-120-million-juicer-nobody-needed.mp4",
+   "dueAt": "2026-12-24T12:30:00+00:00",
+   "hook": "This startup raised a hundred and twenty million dollars for a juicer your hands could beat. (on screen: $120 MILLION / JUICER?!; cover: same)",
+   "pun": "Investors got squeezed harder than the fruit. (beat: the press squashes the investor's money bag, then a close-up of him dizzy, blushing and sweating)",
+   "buffer": {
+    "tiktok": "6b2cf9e119ced2050aac7c3b",
+    "instagram": "6b2cf9e219ced2050aac7c3d",
+    "youtube": "6b2cf9e2b187c1e57cb637f4"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 24 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Axios, 1 Sep 2017, 'Juicero is shutting down, draining VCs of $120 million' (axios.com/wi-fi-juice-maker-juicero-is-shutting-down-2480399093.html): 'had raised $120 million in funding from firms like Google Ventures and Kleiner Perkins'; 'said Friday it is shutting down'",
+    "TechCrunch, 1 Sep 2017, 'RIP Juicero, the $400 venture-backed juice machine' (techcrunch.com/2017/09/01/rip-juicero-the-400-venture-backed-juice-machine/): 'had raised more than $118 million'; company blog: 'we are suspending the sale of the Juicero Press and Produce Packs immediately'; 'a Bloomberg piece showed that the juice packets could be squeezed by hand and did not require a fancy machine'",
+    "Fortune, 17 Jan 2017, 'Juicero juicer price cut' (fortune.com/2017/01/17/juicero-juicer-price-cut/): 'a $699 connected device'; cut 'to $399'; packs 'cost about $5 to $7 apiece'",
+    "Fortune, 19 Apr 2017, 'Juicero investors hands' (fortune.com/2017/04/19/juicero-investors-hands/): 'a Bloomberg investigation revealed Wednesday that these packs can be squeezed just as well by hand'; raised 'roughly $120 million'",
+    "Fortune, 25 Sep 2014, 'Why startups fail, according to their founders' (fortune.com/2014/09/25/why-startups-fail-according-to-their-founders/): 'CB Insights recently parsed 101 post-mortem essays by startup founders'; 'the number-one reason for failure, cited by 42% of polled startups, is the lack of a market need for their product'"
+   ]
   },
   {
    "ep": 28,
