@@ -21,7 +21,7 @@
    "status": "scheduled",
    "media": "media/2026-12-05/ep01-where-does-your-5-coffee-go.mp4",
    "dueAt": "2026-12-05T03:00:00+00:00",
-   "redo_note": "Kept the original £ version at the owner's request (re-scheduled 4 Dec)",
+   "redo_note": "Kept the original \u00a3 version at the owner's request (re-scheduled 4 Dec)",
    "buffer": {
     "facebook": "6b132e8be6d8f4e4b9af0764",
     "instagram": "6b132e8ceeb274c85c0e3ca1",
@@ -43,7 +43,7 @@
    "status": "scheduled",
    "media": "media/2026-12-05/ep02-why-9-99-feels-cheaper-than-10.mp4",
    "dueAt": "2026-12-05T15:00:00+00:00",
-   "redo_note": "Kept the original £ version at the owner's request (re-scheduled 4 Dec)",
+   "redo_note": "Kept the original \u00a3 version at the owner's request (re-scheduled 4 Dec)",
    "buffer": {
     "facebook": "6b132e8ed295acd338405c5f",
     "instagram": "6b132e8ed295acd338405cbc",
@@ -573,7 +573,7 @@
    "joke": true,
    "media": "media/2026-12-20/ep20-how-do-countries-make-money.mp4",
    "dueAt": "2026-12-20T19:00:00+00:00",
-   "hook": "Eighty-six cents of every tax dollar America collects come from taxing people like you. (on screen: 86¢ OF EVERY TAX $1 / COMES FROM YOU?!; cover: 86¢ COMES FROM YOU?!)",
+   "hook": "Eighty-six cents of every tax dollar America collects come from taxing people like you. (on screen: 86\u00a2 OF EVERY TAX $1 / COMES FROM YOU?!; cover: 86\u00a2 COMES FROM YOU?!)",
    "pun": "Every payday, Uncle Sam gets lucky before you do.",
    "buffer": {
     "tiktok": "6b28173d78d95f3ab2064955",
@@ -821,8 +821,23 @@
    "style": "tall-tale",
    "format": "camera journey",
    "cta": "Q:How big is the team you work in? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-24/ep28-100000-workers-5-boss-layers.mp4",
+   "dueAt": "2026-12-24T19:00:00+00:00",
+   "hook": "A hundred thousand workers, and only five layers of bosses. (on screen: 100,000 WORKERS / JUST 5 BOSS LAYERS?!; cover: same)",
+   "pun": "In a pyramid, everybody wants to be on top. (beat: two bosses squeeze onto the top step beside the CEO, who blushes with a sly look)",
+   "buffer": {
+    "tiktok": "6b2d5bcb799bc4be8f2bb826",
+    "instagram": "6b2d5bcb9b795f9a8db56920"
+   },
+   "skipped": "youtube: Buffer refused it (limit reached: YouTube allows 1 scheduled post a day; ep27 at 12:30 used it). facebook: no Facebook channel connected in Buffer on 24 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Gallup, 'Managers' Teams Are Getting Bigger' / span of control (gallup.com/workplace/700718/span-control-optimal-team-size-managers.aspx, 13 Jan 2026): 'The average number of people reporting to managers has increased from 10.9 in 2024 to 12.1 in 2025.' (also reported by Allwork.Space, 14 Jan 2026)",
+    "AWS Executive Insights, 'Amazon's Two Pizza Teams' (aws.amazon.com/executive-insights/content/amazon-two-pizza-team/): 'no team should be big enough that it would take more than two pizzas to feed them'; 'ideally, this is a team of less than 10 people'",
+    "Logic: with ten people per boss, 1 boss -> 10 -> 100 -> 1,000 -> 10,000 bosses (five layers) lead 100,000 workers (10^5)",
+    "Logic: a 40-hour, 52-week working year is 2,080 hours = 124,800 minutes; split across 100,000 people that is about 1.25 minutes each per year"
+   ]
   },
   {
    "ep": 29,
@@ -907,7 +922,7 @@
    "topic": 15,
    "part": 1,
    "title": "How a small idea becomes a $1 million business",
-   "angle": "1,000 customers × $1,000, or 100,000 × $10",
+   "angle": "1,000 customers \u00d7 $1,000, or 100,000 \u00d7 $10",
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:What's your business idea? Tell us below.",
