@@ -978,8 +978,22 @@
    "style": "tall-tale",
    "format": "explainer",
    "cta": "Q:What's your business idea? Tell us below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-27/ep34-small-idea-to-1-million.mp4",
+   "dueAt": "2026-12-27T19:00:00+00:00",
+   "hook": "Your tiny idea is just two numbers from a million dollars. (on screen: 2 NUMBERS / FROM $1M?!; cover: same)",
+   "pun": "So yes, size matters. Just not the size you think. (beat: the founder gives a sly look and blushes, then a whip pan to the giant crowd: CROWD SIZE)",
+   "buffer": {
+    "tiktok": "6b31513bbecfa982019027c7",
+    "instagram": "6b3151433e18cd5004caaa1d"
+   },
+   "skipped": "youtube: Buffer refused it (limit reached: YouTube allows 1 scheduled post a day; ep33 at 12:30 used it). facebook: no Facebook channel connected in Buffer on 27 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Wikipedia, 'The Million Dollar Homepage' (en.wikipedia.org/wiki/The_Million_Dollar_Homepage): Alex Tew, 'a student from Cricklade in Wiltshire, England, conceived The Million Dollar Homepage in August 2005 when he was 21 years old'; 'The website went live on 26 August 2005'; 'an empty square grid of 1,000,000 pixels divided into 10,000 100-pixel blocks' sold at $1 per pixel ('the minimum price was thus $100'); the final 1,000 pixels were auctioned on eBay, 'The auction closed on 11 January with a winning bid of $38,100 that brought the final tally to $1,037,100 in gross'; the site made 'a gross total of $1,037,100 in five months'",
+    "History of Information, 'The Million Dollar Homepage' (historyofinformation.com/detail.php?entryid=2463): Alex Tew, a student from Wiltshire, England, launched it in August 2005; '$1,037,100 in gross income'",
+    "Arithmetic: 1,000 customers x $1,000 = $1,000,000; 100,000 customers x $10 = $1,000,000; 1,000,000 pixels x $1 = $1,000,000 (revenue = customers x price)"
+   ]
   },
   {
    "ep": 35,
