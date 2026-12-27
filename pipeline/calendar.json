@@ -947,8 +947,24 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "follow",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-27/ep33-why-share-prices-go-up-and-down.mp4",
+   "dueAt": "2026-12-27T12:30:00+00:00",
+   "hook": "Nearly six hundred billion dollars, gone in one day, and nothing at the company broke. (on screen: NEARLY $600B / GONE IN 1 DAY?!; cover: same)",
+   "pun": "Turns out, playing hard to get works on shares too. (beat: Raj hugs his share with a sly look and blushes, then a record-scratch freeze-frame on 'But wait.')",
+   "buffer": {
+    "tiktok": "6b30ecdbe1a66c0620b55354",
+    "instagram": "6b30ece63e18cd5004a1c09f",
+    "youtube": "6b30ece6099bea9d03f7fda0"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 27 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "Bloomberg, 27 Jan 2025, 'Nvidia's $589 Billion DeepSeek Rout Is Largest in Market History' (bloomberg.com/news/articles/2025-01-27/asml-sinks-as-china-ai-startup-triggers-panic-in-tech-stocks)",
+    "Tom's Hardware, 28 Jan 2025 (tomshardware.com/tech-industry/artificial-intelligence/nvidia-loses-usd589-billion-in-market-cap-broad-stock-plunge-triggered-by-deepseek-ai-release): 'This wiped out over $589 billion in market capitalization for the company'; 'a nearly 17% drop from its opening price of $142.02'; sell-off 'fueled by the release of DeepSeek R1'",
+    "Reuters via Yahoo Finance, 28 Jan 2025 (finance.yahoo.com/news/chinas-deepseek-sets-off-ai-071458375.html): shares tumbled 'just under 17%', 'evaporating $593 billion of the chipmaker's market value'; investors 'worried that the emergence of a low-cost Chinese artificial intelligence model would threaten the dominance of AI leaders like Nvidia'; closed at $118.42",
+    "Supply and demand for shares: a share's price is the price of the last trade between a buyer and a seller (callback to the umbrella video, 'Why umbrellas cost more when it rains'); the stall prices $100-$130 are illustrative"
+   ]
   },
   {
    "ep": 34,
