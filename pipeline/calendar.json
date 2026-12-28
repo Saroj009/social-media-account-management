@@ -1007,8 +1007,25 @@
    "style": "tall-tale",
    "format": "secret reveal",
    "cta": "Q:Have you ever switched phone brands? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-28/ep35-apple-ecosystem-trap.mp4",
+   "dueAt": "2026-12-28T12:30:00+00:00",
+   "hook": "Almost nine in ten new iPhone buyers already had an iPhone. (on screen: NEARLY 9 IN 10 / BUY IT AGAIN?!; cover: same)",
+   "pun": "Apple doesn't want a fling. It wants you to commit. (beat: Raj leans over his counter with a sly look and holds up a ring box with a tiny phone inside, Sam blushes and gasps, COMMIT? stamp, then a record-scratch freeze-frame on 'But wait.')",
+   "buffer": {
+    "tiktok": "6b32401871989f398814e7fe",
+    "instagram": "6b32402271989f398814e951",
+    "youtube": "6b324023f9cc51f51ed09424"
+   },
+   "skipped": "facebook: no Facebook channel connected in Buffer on 28 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "MacRumors, 17 Jul 2026, 'iPhone Loyalty Rate Climbs to 87% as Switching to Android Slows' (macrumors.com/2026/07/17/iphone-loyalty-rate-climbs-to-87): CIRP, March quarter 2026, 87% loyalty; 'just 12% of new iPhone buyers in the March quarter had come over from an Android phone'",
+    "MacRumors, 9 Apr 2021, 'Apple's Rationale for Not Bringing iMessage to Android Revealed in Legal Documents' (macrumors.com/2021/04/09/epic-apple-no-imessage-on-android/): Epic v. Apple filings; Craig Federighi feared 'iMessage on Android would simply serve to remove [an] obstacle to iPhone families giving their kids Android phones'; a former employee wrote 'iMessage amounts to serious lock-in'",
+    "MacRumors, 9 Sep 2025, 'Here's What the New Apple Watch Lineup Looks Like' (macrumors.com/2025/09/09/new-apple-watch-lineup/): 'Apple Watch Series 11 (42mm): Starts at $399'",
+    "TechCrunch, 21 Mar 2024, 'Here's what the DOJ suit could mean for Apple Watch' (techcrunch.com/2024/03/21/heres-what-the-doj-suit-could-mean-for-apple-watch/): Apple Watch is 'only compatible with the iPhone'; DOJ filing: 'it becomes more costly for that user to purchase a different kind of smartphone'",
+    "Switching costs: standard business-strategy term; App Store purchases and iCloud-linked services don't carry over to Android"
+   ]
   },
   {
    "ep": 36,
