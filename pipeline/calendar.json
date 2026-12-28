@@ -1039,8 +1039,24 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "Q:What makes a great teammate? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-28/ep36-5000-to-1-underdogs-winning-team.mp4",
+   "dueAt": "2026-12-28T19:00:00+00:00",
+   "hook": "Five thousand to one. Those were Leicester City's odds to win the league, and in twenty sixteen, they won it. (on screen: 5,000-TO-1 ODDS / ...AND THEY WON?!; cover: same)",
+   "pun": "And let's be honest, nobody trusts a player. (beat: Raj, ball under his arm, gives the camera a sly look; on 'player' he blushes, a pink PLAYER? stamp pops and Lily and Ben side-eye him, then laugh)",
+   "buffer": {
+    "tiktok": "6b32a12d9efd29bb472919af",
+    "instagram": "6b32a13726472f34b870a2c4"
+   },
+   "skipped": "youtube: Buffer refused it (limit reached: YouTube allows 1 scheduled post a day; ep35 at 12:30 used it). facebook: no Facebook channel connected in Buffer on 28 Dec (channels are TikTok, YouTube, Instagram)",
+   "sources": [
+    "CBS Sports, 2 May 2016, 'Everything you should know about 5,000-to-1 Premier League champ Leicester' (cbssports.com/soccer/news/everything-you-should-know-about-5000-to-1-premier-league-champ-leicester): 'Before the start of the Premier League season, Leicester City were a 5,000-to-1 shot to win the league'",
+    "Yahoo Sports (PA), 2 May 2021, 'On this day in 2016: 5,000-1 outsiders Leicester win Premier League title' (uk.sports.yahoo.com/news/day-2016-5-000-1-050000855.html): crowned champions in May 2016 when Tottenham drew with Chelsea",
+    "World Economic Forum, 9 Dec 2015, 'Google's surprising discovery about effective teams' (weforum.org/stories/2015/12/googles-surprising-discovery-about-effective-teams): 'Over a period of two years, a group of researchers at the company analysed more than 180 teams'; 'Who is on a team matters less than how the team members interact'; 'by far the most important team dynamic is psychological safety' (narrated simply as trust)",
+    "Inc., 19 Jul 2017, 'Google Spent 2 Years Studying 180 Teams. The Most Successful Ones Shared These 5 Traits' (inc.com/michael-schneider/google-thought-they-knew-how-to-create-the-perfect.html): Project Aristotle studied 180 Google teams; 'Structure and clarity': 'High-performing teams have clear goals, and have well-defined roles within the group'",
+    "The football team in the pictures is an invented cartoon team, not Leicester City; no real players are drawn"
+   ]
   },
   {
    "ep": 37,
