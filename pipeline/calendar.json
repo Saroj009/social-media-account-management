@@ -1101,8 +1101,27 @@
    "style": "tall-tale",
    "format": "story",
    "cta": "save",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-29/ep38-ceo-fired-by-video-call-boardroom.mp4",
+   "dueAt": "2026-12-29T19:00:00+00:00",
+   "hook": "In twenty twenty-three, OpenAI's board fired its CEO on a video call. Days later, he was back. (on screen: CEO FIRED / BY VIDEO CALL?!; cover: same + FIRED BY THE BOARD stamp)",
+   "pun": "Raj makes one, Lily seconds it. Wow, those two are moving fast. (beat: Raj and Lily stand and meet at the end of the table, blush and trade a look, the others side-eye them, pink OOOH! MOVING FAST? stamp and a heart; then the pattern interrupt: grey record-scratch freeze-frame on 'But wait.')",
+   "buffer": {
+    "tiktok": "6b33f50683506ddaddd9b063",
+    "instagram": "6b33f51083506ddaddd9b23a"
+   },
+   "skipped": "youtube: Buffer refused it ('Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.'); not switched to a reminder. facebook: no Facebook channel connected in Buffer on 29 Dec (channels are TikTok, YouTube, Instagram). Buffer upload_asset refused (connector needs more permissions), so the video was attached by its raw GitHub URL as before",
+   "sources": [
+    "TechCrunch, 5 Jan 2024, 'A timeline of Sam Altman's firing from OpenAI and the fallout' (techcrunch.com/2024/01/05/a-timeline-of-sam-altmans-firing-from-openai-and-the-fallout): November 17, 2023: 'Sam Altman was fired as CEO'; November 21: OpenAI and Altman 'have reached an agreement in principle' for him to return as CEO (four days later, narrated as 'Days later')",
+    "Fortune / AP, 18 Nov 2023, 'How did OpenAI fire Sam Altman' (fortune.com/2023/11/18/how-did-openai-fire-sam-altman-greg-brockman-rogue-board): 'Altman was asked to join a video meeting at noon Friday with the company's board members', during which he was told he was being fired",
+    "Spencer Stuart via Harvard Law School Forum on Corporate Governance, 3 Nov 2025, '2025 U.S. Board Index' (corpgov.law.harvard.edu/2025/11/03/2025-u-s-board-index/): S&P 500 director pay: 'Average pay increased 3% to $336,352' (narrated as 'over three hundred thousand dollars a year')",
+    "Spencer Stuart, 2026 U.S. Spencer Stuart Board Index Highlights (spencerstuart.com/.../2026_US_Spencer_Stuart_Board_Index_Highlights.pdf): 'Average number of board meetings' 7.5; boards meet 'seven to eight times a year on average' (narrated as 'about eight meetings')",
+    "Investor.gov (SEC), glossary 'Annual Meeting' (investor.gov/introduction-investing/investing-basics/glossary/annual-meeting): 'At this meeting, shareholders vote to elect the board of directors and on other corporate business'",
+    "NYSE Listed Company Manual 303A.01 and Nasdaq Rule 5605(b)(1): listed US companies must have a majority of independent directors (narrated as 'Most directors must be outsiders')",
+    "Board procedure: motions are proposed and seconded, then decided by majority vote of directors present at a meeting with a quorum (e.g. Delaware General Corporation Law s.141(b)); boards appoint and remove the CEO and set executive pay (standard corporate governance)",
+    "Raj, Lily and the board in the pictures are invented cartoon characters; no real people are drawn, and the CEO in the hook is shown only as an empty chair"
+   ]
   },
   {
    "ep": 39,
