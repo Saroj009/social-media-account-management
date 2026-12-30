@@ -1135,8 +1135,25 @@
    "style": "tall-tale",
    "format": "experiment",
    "cta": "Q:Will you check the bottom shelf next time? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-30/ep39-eye-level-is-buy-level.mp4",
+   "dueAt": "2026-12-30T12:30:00+00:00",
+   "hook": "The box at eye level? It paid to be there. (on screen: EYE LEVEL / IS PAID FOR?!; cover: same + PAID FOR THIS SPOT stamp)",
+   "pun": "Those brands are checking you out, before you even reach the checkout. (beat: POV from inside the shelf, Raj blushes with a sly look, pink OOH! CHECKING YOU OUT? stamp and a heart, then the checkout clerk winks under the CHECKOUT sign; pattern interrupt: grey record-scratch freeze-frame with WAIT... on 'But wait.')",
+   "buffer": {
+    "tiktok": "6b34e26898eccc947ca6bf84",
+    "instagram": "6b34e2692d966fc1e38dafd3"
+   },
+   "skipped": "youtube: Buffer refused it ('Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.'); not switched to a reminder. facebook: no Facebook channel connected in Buffer on 30 Dec (channels are TikTok, YouTube, Instagram). Video attached by its raw GitHub URL as before",
+   "sources": [
+    "NPR, The Indicator from Planet Money, 2019, 'How Grocery Shelves Get Stacked' (npr.org/transcripts/718711109) and npr.org/transcripts/721829024: 'Manufacturers pay fees to secure certain spots'; 'manufacturers have to pay by the inch'; 'In 2015, Goldman Sachs says consumer goods companies paid more than $200 billion to retailers in placement fees' (narrated as 'Goldman Sachs put placement fees at over two hundred billion dollars in one year')",
+    "Supermarket News, 24 Nov 2003, 'Slotting fees can top $2 million: FTC' (supermarketnews.com/grocery-operations/slotting-fees-can-top-2-million-ftc), on the FTC report 'Slotting Allowances in the Retail Grocery Industry' (14 Nov 2003): slotting fees for the national introduction of a new product 'could range from a little under $1 million to more than $2 million' (background for 'brands pay supermarkets for the best spots')",
+    "Consumer Reports, 2026, 'How store-brand groceries can help you save' (consumerreports.org/money/store-private-label-brands/how-store-brand-groceries-can-help-you-save-a4379816935/): store brands sell 'at prices typically 25 to 30 percent lower than their name-brand counterparts'; ClickOnDetroit / WDIV, 12 Jun 2026, on the same CR analysis: 'savings run 25 to 30 percent off standard grocery items'",
+    "Idaho State University College of Business blog, 21 Feb 2025, 'The power of eye level placement' (national brands 'get premium shelf space'; 'You may just find your new favorite product at the bottom of the shelf') and Grocery Coupon Guide via inkl, 'Why the bottom shelf is a goldmine for private label bargains' (store brands usually on the bottom shelf): narrated with a hedge as 'Store brands often sit lower'",
+    "Harris, Webb, Sacco & Pomeranz, 'Marketing to Children in Supermarkets', International Journal of Environmental Research and Public Health 17(4):1284, 2020 (audit of 400 US supermarkets): child-targeted cereals were on bottom shelves in 38% of stores vs 15% for adult cereals; 'child-targeted foods are commonly placed on shelves at children's eye level' (narrated as 'at your child's eye level, where kids' cereals often sit')",
+    "The experiment is illustrative: Raj, Lily, the kid, the brand rep, the store boss and the clerk are invented cartoon characters; product names (GOLDEN FLAKES, ROCKET POPS, STORE BRAND OATS etc.) and shelf prices are invented; Lily's basket coming out 'about a quarter cheaper' (gauge -25%) is set inside the 25-30% Consumer Reports range. No real brands, logos or people are shown."
+   ]
   },
   {
    "ep": 40,
