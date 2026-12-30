@@ -1167,8 +1167,25 @@
    "style": "tall-tale",
    "format": "camera journey",
    "cta": "Q:Which country should we explain next? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-30/ep40-mcdonalds-runs-5-percent.mp4",
+   "dueAt": "2026-12-30T19:00:00+00:00",
+   "hook": "McDonald's doesn't run ninety-five percent of its own restaurants. (on screen: 95% RUN BY / SOMEONE ELSE?!; cover: same + FRANCHISED · 45,356 RESTAURANTS · 95% stamp)",
+   "pun": "Let's just say this company has a partner in every port. (beat: punch-in two-shot on the world map, Raj gives a sly look and blushes, Lily laughs and blushes, pink PARTNER? IN EVERY PORT stamp and two hearts, 0.7 s pause; pattern interrupt next: grey record-scratch freeze-frame with WAIT... on 'But wait.')",
+   "buffer": {
+    "tiktok": "6b3545562d966fc1e3bddfbb",
+    "instagram": "6b354556897ea29066a1c784"
+   },
+   "skipped": "youtube: Buffer refused it ('Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.'); not switched to a reminder. facebook: no Facebook channel connected in Buffer on 30 Dec (channels are TikTok, YouTube, Instagram). Video attached by its raw GitHub URL as before",
+   "sources": [
+    "McDonald's Corporation Form 10-K for fiscal 2025 (lobbyregister.bundestag.de/media/6a/f9/769258/10-k-2025.pdf): 'Of the 45,356 McDonald's restaurants at year-end 2025, approximately 95% were franchised'; 'communities across more than 100 countries'; 'Conventional franchisees contribute to the Company's revenue, primarily through the payment of rent and royalties based upon a percent of sales'; 'the Company owned approximately 56% of the land and approximately 80% of the buildings for restaurants in its consolidated markets'; 2025 revenues from franchised restaurants: 'Rents $ 10,442', 'Royalties 6,018' (millions), vs sales by Company-owned and operated restaurants $9,690 million; the company 'relies upon numerous independent suppliers' and a 'global sourcing network'",
+    "McDonald's Q4 and full year 2025 results (corporate.mcdonalds.com/corpmcd/our-stories/article/Q4-full-year-2025-results.html and Exhibit 99.1): total revenues $26,885 million; 'over 45,000 locations in over 100 countries'",
+    "Fox Business, 22 Sep 2023, 'McDonald's hikes royalty fees for new US, Canada franchise restaurants' (foxbusiness.com/lifestyle/mcdonalds-raise-royalty-fees-new-franchise-restaurants-us-canada): royalty fees 'were previously 4%'; 'Starting January, McDonald's said it is raising this fee to 5%' (narrated as 'new American franchises pay five cents of every dollar')",
+    "Tasting Table, 25 Jun 2025, 'The Star Ingredient McDonald's Leaves Off The Menu In India' (tastingtable.com/1892829/mcdonalds-menu-india-no-beef/): 'Beef patties are nowhere to be found in any Indian McDonald's'; the Maharaja Mac 'uses chicken patties'",
+    "Head office in Chicago: McDonald's global headquarters is in Chicago (10-K cover page address).",
+    "Raj (head office) and Lily (local franchisee) are invented cartoon characters; the shop signs (BURGERS, BUN HQ) are invented; no real logos, trade dress or real people are shown. 'A landlord with fries' is a joke summary of the rent figures above."
+   ]
   },
   {
    "ep": 41,
