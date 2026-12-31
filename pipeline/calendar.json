@@ -1199,8 +1199,24 @@
    "style": "tall-tale",
    "format": "secret reveal",
    "cta": "Q:Have you fallen for 'only 2 left'? Comment below.",
-   "status": "todo",
-   "joke": true
+   "status": "scheduled",
+   "joke": true,
+   "media": "media/2026-12-31/ep41-only-2-left-might-be-fake.mp4",
+   "dueAt": "2026-12-31T19:00:00+00:00",
+   "hook": "Only two left? That warning might be fake. (on screen: ONLY 2 LEFT?! / MIGHT BE FAKE; cover: same, over the ONLY 2 LEFT! cart)",
+   "pun": "Turns out that product isn't rare, it's just playing hard to get. (beat: square-on two-shot, Raj gives a sly look and blushes, Lily laughs and blushes, pink HARD TO GET? stamp and two hearts, 0.75 s pause; pattern interrupt next: grey record-scratch freeze-frame with WAIT... on 'But wait.')",
+   "buffer": {
+    "tiktok": "6b36941f897ea29066312835",
+    "instagram": "6b36941f897ea29066312876"
+   },
+   "skipped": "youtube: Buffer refused it ('Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.'); not switched to a reminder. facebook: no Facebook channel connected in Buffer on 31 Dec (channels are TikTok, YouTube, Instagram). Video attached by its raw GitHub URL as before",
+   "sources": [
+    "Worchel, Lee & Adewole (1975), 'Effects of supply and demand on ratings of object value', Journal of Personality and Social Psychology 32(5), 906-914 (uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf): participants got a jar holding 'either 2 or 10 chocolate chip cookies' (the same cookies); abstract: 'cookies in scarce supply were rated as more desirable than cookies in abundant supply'",
+    "Mathur et al. (2019), 'Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites' (arxiv.org/pdf/1907.07032; webtransparency.cs.princeton.edu/dark-patterns): 'we gathered 53,180 product pages from 11,286 shopping websites'; deceptive low-stock messages that were decremented 'according to a schedule'; deceptive countdown timers that reset after timing out with the offer still valid",
+    "University of Chicago News, 27 Nov 2019, 'The dirty tricks of online shopping, designed to make you spend more' (news.uchicago.edu/story/dirty-tricks-online-shopping-designed-make-you-spend-more), on the same study: 'countdown timers for limited-time sales that reset every time the user reloaded the page'; 'low-stock or high-demand notifications that appear on a recurring schedule'",
+    "US Federal Trade Commission press release, 15 Sep 2022, 'FTC Report Shows Rise in Sophisticated Dark Patterns Designed to Trick and Trap Consumers' (ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers): 'countdown timers designed to make consumers believe they only have a limited time' when the offer is not actually time-limited (background for 'that warning might be fake')",
+    "Illustrative: Raj, Lily, the professor and Tom are invented cartoon characters; the UMBRELLAS cart, its $40 price, the crate pile and the FLASH SALE phone screen are invented. 'Might be fake' is hedged: the study found some, not all, scarcity messages were deceptive. No real brands, logos or people are shown."
+   ]
   },
   {
    "ep": 42,
